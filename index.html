@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Flower Yarn Sort</title>
+  <style>
+    :root {
+      --bg-top: #f3dcba;
+      --bg-bottom: #e2be8d;
+      --card-bg: #fff8ed;
+      --card-border: #8b5228;
+      --wood-dark: #542d14;
+      --text-main: #4a2812;
+      --text-muted: #764b2c;
+      --accent-green: #699838;
+      --accent-green-dark: #4b7322;
+      --pill-bg: #f6e7ce;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      min-height: 100vh;
+      line-height: 1.65;
+      padding: 28px 16px 48px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--card-bg);
+      border: 2px solid var(--card-border);
+      color: var(--wood-dark);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      box-shadow: 0 3px 0 rgba(84, 45, 20, 0.16);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      color: var(--wood-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 3px solid var(--card-border);
+      border-radius: 22px;
+      padding: 28px clamp(18px, 4vw, 34px);
+      box-shadow: 0 12px 28px rgba(84, 45, 20, 0.16);
+      margin-bottom: 18px;
+    }
+
+    .contact-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--pill-bg);
+      border: 2px solid rgba(139, 82, 40, 0.3);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+
+    .contact-label {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .contact-email {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--wood-dark);
+      word-break: break-all;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(180deg, #7cb042 0%, var(--accent-green) 100%);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 2px solid var(--wood-dark);
+      box-shadow: 0 3px 0 var(--wood-dark);
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      filter: brightness(1.04);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--wood-dark);
+      font-family: inherit;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      color: var(--wood-dark);
+      margin: 0 0 14px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid rgba(139, 82, 40, 0.2);
+    }
+
+    .faq-item {
+      padding: 14px 16px;
+      background: var(--pill-bg);
+      border: 1.5px solid rgba(139, 82, 40, 0.22);
+      border-radius: 14px;
+      margin-bottom: 12px;
+    }
+
+    .faq-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      color: var(--wood-dark);
+      margin: 0 0 4px;
+    }
+
+    .faq-a {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent-green-dark);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">Flower Yarn Sort</div>
+      <h1>Player Support</h1>
+      <p class="subtitle">Need help with a level, feedback, or bug report? We&rsquo;re happy to help.</p>
+    </header>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <div class="contact-banner">
+        <div>
+          <div class="contact-label">Support Email</div>
+          <div class="contact-email" id="support-email">mayurbakraniya.developer@gmail.com</div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="mailto:mayurbakraniya.developer@gmail.com?subject=Flower%20Yarn%20Sort%20Support">Email Support</a>
+          <button type="button" class="btn btn-secondary" id="copy-btn">Copy Email</button>
+        </div>
+      </div>
+
+      <p style="margin: 16px 0 4px;">
+        To help us resolve your issue faster, please include:
+      </p>
+      <ul>
+        <li>Your device model (for example, iPhone 15 or iPad) and iOS version</li>
+        <li>The level number where the issue occurred</li>
+        <li>A brief description or screenshot of what happened</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">How do I play Flower Yarn Sort?</p>
+        <p class="faq-a">
+          Tap colored yarn spools to send them along the belt and collect matching yarn stitches from the flower pattern above. Clear every stitch to complete the level without filling all waiting slots.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">How do I adjust sound effects and music?</p>
+        <p class="faq-a">
+          Tap the <strong>Settings</strong> gear icon in the top-right corner of the Home screen, or tap the <strong>Pause</strong> button in the top-right corner during gameplay, then drag the sound and music sliders or tap the icons to mute.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">When do the boosters unlock?</p>
+        <p class="faq-a">
+          The <strong>Extra Spool</strong> booster is available from Level 1, <strong>Shuffle</strong> unlocks at Level 5, and <strong>Pick Any Spool</strong> unlocks at Level 10. Completing levels also earns coins and fills your free booster progress bar.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">How is my game progress saved?</p>
+        <p class="faq-a">
+          Your unlocked levels, coins, and audio settings are saved automatically on your device. Please note that deleting the app removes locally stored progress.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Flower Yarn Sort &middot; <a href="mailto:mayurbakraniya.developer@gmail.com">mayurbakraniya.developer@gmail.com</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var copyBtn = document.getElementById("copy-btn");
+      var email = "mayurbakraniya.developer@gmail.com";
+      if (!copyBtn) return;
+      copyBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            copyBtn.textContent = "Copied!";
+            setTimeout(function () {
+              copyBtn.textContent = "Copy Email";
+            }, 2000);
+          });
+        } else {
+          window.location.href = "mailto:" + email;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
